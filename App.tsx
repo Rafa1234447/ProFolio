@@ -38,7 +38,7 @@ const projects: Project[] = [
       "Limpieza profunda del interior y cuidado de las superficies de tu vehículo.",
     technologies: ["Aspirado profundo", "Limpieza interior", "Protección UV"],
     image:
-      "https://images.unsplash.com/photo-1605164599901-2bbf34e42bd1?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=85",
   },
   {
     id: "4",
@@ -47,7 +47,7 @@ const projects: Project[] = [
       "Aplicación desarrollada durante el curso de desarrollo móvil.",
     technologies: ["React Native", "TypeScript"],
     image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900",
-    url: "https://github.com/expo/expo",
+    url: "https://github.com/Rafa1234447/ProFolio",
   },
 ];
 
